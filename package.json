@@ -191,6 +191,9 @@
     "webpack-hot-middleware": "^2.21.0",
     "xmldom": "^0.1.27"
   },
+  "resolutions": {
+    "fsevents": "^1.2.13"
+  },
   "devEngines": {
     "node": ">=6.x"
   },
